@@ -334,9 +334,10 @@ html,body{overflow-x:clip}
 .invite .deboss{margin:0;width:clamp(150px,18vw,200px);--lx:-1;--ly:-1}
 .invite .deboss .sh{display:block;filter:drop-shadow(0 .5px 0 rgba(255,255,255,.55))}
 .invite .deboss .dbx{position:relative;background:#FFFFFF;--o:1.2px}
+@media (max-width:700px){.invite .deboss .dbx{--o:.6px}}
 .invite .deboss .dbx i{position:absolute;inset:0;-webkit-mask:var(--m) no-repeat;mask:var(--m) no-repeat;-webkit-mask-size:100% 100%;mask-size:100% 100%}
 .invite .deboss .dbx i.d1{background:#A79D8C;-webkit-mask-position:calc(var(--o)*-1) calc(var(--o)*-1);mask-position:calc(var(--o)*-1) calc(var(--o)*-1)}
-.invite .deboss .dbx i.d2{background:linear-gradient(160deg,#E2DDD2,#E8E3DA 60%,#E4DFD5);-webkit-mask-image:var(--m),var(--m);mask-image:var(--m),var(--m);-webkit-mask-position:var(--o) var(--o),calc(var(--o)*-.4) calc(var(--o)*-.4);mask-position:var(--o) var(--o),calc(var(--o)*-.4) calc(var(--o)*-.4);-webkit-mask-composite:source-in;mask-composite:intersect}
+.invite .deboss .dbx i.d2{background:linear-gradient(160deg,#D8D1C4,#DED8CC 60%,#DAD3C7);-webkit-mask-image:var(--m),var(--m);mask-image:var(--m),var(--m);-webkit-mask-position:var(--o) var(--o),calc(var(--o)*-.4) calc(var(--o)*-.4);mask-position:var(--o) var(--o),calc(var(--o)*-.4) calc(var(--o)*-.4);-webkit-mask-composite:source-in;mask-composite:intersect}
 .invite .kicker{margin:clamp(22px,2.6vw,30px) 0 0;color:var(--ox)}
 .invite .lede{margin-top:clamp(22px,2.6vw,30px);display:grid;gap:12px;max-width:40ch;color:var(--graphite)}
 .invite .lede p{margin:0}
